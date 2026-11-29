@@ -35,6 +35,7 @@ function isSuspicious(rec) {
   if (!rec) return false;
   if (rec.honeypot) return true;
   if (rec.bot) return true;
+  if (rec.country && rec.country !== 'TR' && !rec.converted) return true;
   if (rec.clicks >= 2 && !rec.converted) return true;
   return false;
 }
