@@ -136,7 +136,7 @@ function head({ title, description, canonical, ogImage, heroPreload, schemas = [
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap"></noscript>
-  <link rel="stylesheet" href="/css/style.css?v=14">${gtmHeadBlock}
+  <link rel="stylesheet" href="/css/style.css?v=15">${gtmHeadBlock}
   <script>window.__SITE_ADS__=${adsConfig};</script>
 ${schemaBlocks}
 </head>

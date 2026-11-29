@@ -684,10 +684,26 @@ h1, h2, h3, h4 {
   }
 }
 
-/* Desktop-Only Hero CTAs (Rule 2.2.3: Strictly Hidden <= 768px!) */
+/* Hero CTAs: Mobilde yalnızca tek ve temiz "Hemen Ara" numara butonu görünür, masaüstünde tüm butonlar yan yana */
 .hero-desktop-actions,
 .hero-section .cta-row {
-  display: none !important;
+  display: flex !important;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+@media (max-width: 768px) {
+  .hero-desktop-actions .btn-whatsapp,
+  .hero-section .cta-row .btn-whatsapp {
+    display: none !important;
+  }
+  .hero-desktop-actions .btn-call,
+  .hero-section .cta-row .btn-call {
+    width: 100%;
+    min-height: 50px;
+    font-size: 0.98rem;
+  }
 }
 
 @media (min-width: 769px) {
