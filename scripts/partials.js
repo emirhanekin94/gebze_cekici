@@ -551,7 +551,7 @@ function stickyActions(regionName = 'Gebze') {
 
 function scripts() {
   return `<script src="/js/main.js?v=4" defer></script>
-<script src="/js/anti-fraud.js" defer></script>
+<script src="/js/anti-fraud.js?v=2" defer></script>
 </body>
 </html>`;
 }

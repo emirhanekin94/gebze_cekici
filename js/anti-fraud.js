@@ -3,9 +3,10 @@
  * GOOGLE ADS CLICK FRAUD & BOT KORUMA KALKANI (js/anti-fraud.js)
  * Tüm sayfalarda defer ile yüklüdür.
  * 1) gclid / wbraid / gbraid / gad_source / utm_medium=cpc mükerrer tıklama takibi
- * 2) Netlify Function (fraud-log) ile ücretsiz otomatik IP tespit kaydı
- * 3) Görünmez Honeypot bot tuzağı
- * 4) tel: ve WhatsApp butonlarında 800ms altı flood/spam tıklama debounce koruması
+ * 2) Headless / otomasyon bot tespiti (webdriver, phantom, nightmare, boş dil/ekran)
+ * 3) Netlify Function (fraud-log) ile ücretsiz otomatik IP tespit kaydı
+ * 4) Görünmez Honeypot bot tuzağı
+ * 5) tel: ve WhatsApp butonlarında 800ms altı flood/spam tıklama debounce koruması
  * ============================================================================
  */
 (function () {
@@ -44,7 +45,17 @@
     } catch (e) {}
   }
 
-  // 1. Reklam Tıklama Parametresi & Mükerrer Giriş Tespiti
+  function isAutomatedBrowser() {
+    try {
+      if (navigator.webdriver === true) return true;
+      if (window._phantom || window.callPhantom || window.__nightmare) return true;
+      if (navigator.languages && navigator.languages.length === 0) return true;
+      if (typeof screen !== 'undefined' && (screen.width === 0 || screen.height === 0)) return true;
+    } catch (e) {}
+    return false;
+  }
+
+  // 1. Reklam Tıklama Parametresi & Mükerrer Giriş + Bot Tespiti
   var isPaidClick = false;
   try {
     var params = new URLSearchParams(window.location.search);
@@ -58,6 +69,11 @@
     if (isPaidClick) {
       sessionStorage.setItem(PAID_SESSION_KEY, '1');
       sendFraudBeacon('visit');
+
+      if (isAutomatedBrowser()) {
+        sendFraudBeacon('bot');
+        fireFraudEvent('bot_detected', { path: window.location.pathname });
+      }
 
       var now = Date.now();
       var raw = localStorage.getItem(STORAGE_KEY);

@@ -4,6 +4,8 @@ const ADMIN_TOKEN = process.env.FRAUD_LOG_TOKEN || 'gck_9f8e7d6c5b4a3210_gebze20
 const STORE_NAME = 'ads-fraud-guard';
 const BLOB_KEY = 'ip-records-v1';
 const RETENTION_MS = 30 * 24 * 60 * 60 * 1000;
+const GOOD_BOT_UA_RE = /adsbot-google|googlebot|mediapartners-google|bingbot/i;
+const BAD_BOT_UA_RE = /headlesschrome|phantomjs|puppeteer|playwright|selenium|webdriver|curl\/|python-requests|wget\/|scrapy|httpclient/i;
 
 function getClientIp(req) {
   const nfIp = req.headers.get('x-nf-client-connection-ip');
@@ -11,6 +13,17 @@ function getClientIp(req) {
   const xff = req.headers.get('x-forwarded-for');
   if (xff) return xff.split(',')[0].trim();
   return 'unknown';
+}
+
+function getCountryCode(req) {
+  try {
+    const raw = req.headers.get('x-nf-geo');
+    if (!raw) return '';
+    const parsed = JSON.parse(Buffer.from(raw, 'base64').toString('utf8'));
+    return parsed?.country?.code || '';
+  } catch {
+    return '';
+  }
 }
 
 function isValidPublicIp(ip) {
@@ -21,6 +34,7 @@ function isValidPublicIp(ip) {
 function isSuspicious(rec) {
   if (!rec) return false;
   if (rec.honeypot) return true;
+  if (rec.bot) return true;
   if (rec.clicks >= 2 && !rec.converted) return true;
   return false;
 }
@@ -67,6 +81,14 @@ export default async (req) => {
   }
 
   if (req.method === 'POST') {
+    const ua = req.headers.get('user-agent') || '';
+    if (GOOD_BOT_UA_RE.test(ua)) {
+      return new Response(JSON.stringify({ ok: true, skipped: true }), {
+        status: 200,
+        headers: { 'content-type': 'application/json' }
+      });
+    }
+
     const ip = getClientIp(req);
     if (!isValidPublicIp(ip)) {
       return new Response(JSON.stringify({ ok: true, skipped: true }), {
@@ -98,12 +120,20 @@ export default async (req) => {
       clicks: 0,
       converted: false,
       honeypot: false,
+      bot: false,
       firstSeen: now,
       lastSeen: now,
       paths: []
     };
 
     rec.lastSeen = now;
+    const country = getCountryCode(req);
+    if (country) rec.country = country;
+
+    if (BAD_BOT_UA_RE.test(ua)) {
+      rec.bot = true;
+    }
+
     if (eventType === 'visit') {
       // Count new paid visit if > 10s since last visit beacon from same IP
       if (rec.clicks === 0 || now - (rec.lastVisitAt || 0) > 10000) {
@@ -114,6 +144,8 @@ export default async (req) => {
       rec.converted = true;
     } else if (eventType === 'honeypot') {
       rec.honeypot = true;
+    } else if (eventType === 'bot') {
+      rec.bot = true;
     }
 
     const p = String(body.path || '/').slice(0, 80);

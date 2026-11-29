@@ -2,7 +2,7 @@ name: Google Ads IP Ban Sync
 
 on:
   schedule:
-    - cron: '0 7 */3 * *' # Her 3 gunde bir TSİ 10:00
+    - cron: '0 * * * *' # Her saat basi (aylik ~720 dk < 2000 ucretsiz dk)
   workflow_dispatch:
 
 jobs:
