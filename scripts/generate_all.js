@@ -246,7 +246,7 @@ ${P.headerNav('home')}
   </section>
 
   <!-- Akıcı Bölge Koridor Şeridi (Saf CSS, 0 KB JS) -->
-  <div class="corridor-marquee" aria-label="Hizmet Koridorlarımız">
+  <div class="corridor-marquee" role="region" aria-label="Hizmet Koridorlarımız">
     <div class="marquee-track">
       ${['Gebze', 'GOSB', 'TEM Gebze', 'D-100 Gebze', 'TOSB', 'Çayırova', 'Darıca', 'Dilovası', 'Osmangazi Köprüsü', 'Eskihisar', 'Bilişim Vadisi', 'Şekerpınar', 'Gebze', 'GOSB', 'TEM Gebze', 'D-100 Gebze', 'TOSB', 'Çayırova', 'Darıca', 'Dilovası', 'Osmangazi Köprüsü', 'Eskihisar', 'Bilişim Vadisi', 'Şekerpınar']
         .map(loc => `<span class="marquee-item">${loc} <span class="marquee-dot" aria-hidden="true"></span></span>`)
@@ -309,10 +309,10 @@ ${P.headerNav('home')}
           <h2 class="section-title">Gebze Sürücülerinin Gerçek Deneyimleri</h2>
           <p class="section-desc">GOSB’tan TEM gişelerine, Bayramoğlu’ndan Eskihisar rampasına kadar yolda kaldığında bizi tercih eden sürücülerin yorumları.</p>
         </div>
-        <div class="rating-summary-card" aria-label="5 üzerinden 5.0 ortalama müşteri puanı">
+        <div class="rating-summary-card" role="group" aria-label="5 üzerinden 5.0 ortalama müşteri puanı">
           <span class="rating-big-score">${BUSINESS.rating.value}</span>
           <div class="rating-summary-meta">
-            <div class="review-stars">${P.ICONS.star}${P.ICONS.star}${P.ICONS.star}${P.ICONS.star}${P.ICONS.star}</div>
+            <div class="review-stars" aria-hidden="true">${P.ICONS.star}${P.ICONS.star}${P.ICONS.star}${P.ICONS.star}${P.ICONS.star}</div>
             <span>${BUSINESS.rating.count} Doğrulanmış Değerlendirme</span>
           </div>
         </div>
@@ -322,7 +322,7 @@ ${P.headerNav('home')}
           const initials = rev.name.split(/\s+/).map(w => w[0] || '').join('').slice(0, 2).toUpperCase();
           return `<article class="review-card">
           <div class="review-top">
-            <div class="review-stars" aria-label="5 üzerinden 5 yıldız">${P.ICONS.star}${P.ICONS.star}${P.ICONS.star}${P.ICONS.star}${P.ICONS.star}</div>
+            <div class="review-stars" role="img" aria-label="5 üzerinden 5 yıldız">${P.ICONS.star}${P.ICONS.star}${P.ICONS.star}${P.ICONS.star}${P.ICONS.star}</div>
             <span class="review-verified">Doğrulanmış Hizmet</span>
           </div>
           <p class="review-text">“${P.esc(rev.text)}”</p>

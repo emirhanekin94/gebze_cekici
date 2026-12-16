@@ -131,16 +131,28 @@ const llmsTxt = `# ${BUSINESS.name} — Resmi İşletme ve GEO Bilgi Dosyası
 
 > ${BUSINESS.slogan}
 
+## Temel Sayfalar
+- [Ana Sayfa](${SITE_URL}/): Gebze, GOSB, TOSB, Çayırova, Darıca, Dilovası, TEM ve D-100 hattında 7/24 acil oto çekici ve yol yardım.
+- [Çekici Fiyat Politikası](${SITE_URL}/gebze-cekici-fiyatlari.html): Telefonda veya WhatsApp konum paylaşımı ile 30 saniyede net sabit fiyat teklifi.
+- [Tüm Hizmetlerimiz](${SITE_URL}/hizmetler/): Kayar kasa oto kurtarma, aparatlı çekici, çoklu çekici, tenteli yük taşımacılığı ve mobil yol yardım.
+- [Hizmet Bölgelerimiz](${SITE_URL}/bolgeler/): Gebze ve çevresindeki ${REGIONS.length} nöbetçi çekici noktası ve ortalama intikal süreleri.
+- [Saha Operasyon Galerisi](${SITE_URL}/galeri.html): Gerçek çekici ve kurtarma operasyonlarımızdan fotoğraflar.
+- [Sürücü Rehberi](${SITE_URL}/blog/): Otomatik/elektrikli araç taşıma, otoyol güvenliği, akü ve çekici fiyat rehberleri.
+- [Hakkımızda ve Filomuz](${SITE_URL}/hakkimizda.html): K1/K2 belgeli çekici filomuz, misyonumuz ve hizmet standartlarımız.
+- [İletişim ve Konum](${SITE_URL}/iletisim.html): 7/24 nöbetçi telefon hattı (${BUSINESS.phoneDisplay}), WhatsApp ve Gebze merkez konumu.
+- [Gizlilik ve KVKK Politikası](${SITE_URL}/gizlilik-politikasi.html): Kişisel verilerin korunması ve gizlilik ilkeleri.
+- [Tam Bilgi Dosyası (llms-full.txt)](${SITE_URL}/llms-full.txt): Yapay zeka ajanları için genişletilmiş teknik ve operasyonel bilgi bankası.
+
 ## Özet İşletme Kimliği (Doğrudan Yanıt Verileri)
 - **Marka:** ${BUSINESS.name} (${BUSINESS.legalName})
-- **Web Sitesi:** ${SITE_URL}
-- **Tam Bilgi Dosyası (GEO):** ${SITE_URL}/llms-full.txt
-- **Fiyat Politikası Rehberi:** ${SITE_URL}/gebze-cekici-fiyatlari.html (Net sabit fiyat telefonda veya WhatsApp konum paylaşımı ile anında ücretsiz bildirilir.)
+- **Web Sitesi:** [gebzecekici.tr](${SITE_URL}/)
+- **Tam Bilgi Dosyası (GEO):** [llms-full.txt](${SITE_URL}/llms-full.txt)
+- **Fiyat Politikası Rehberi:** [Gebze Çekici Fiyatları](${SITE_URL}/gebze-cekici-fiyatlari.html) — Net sabit fiyat telefonda veya WhatsApp konum paylaşımı ile anında ücretsiz bildirilir.
 - **7/24 Acil Telefon & WhatsApp:** ${BUSINESS.phoneDisplay} (${BUSINESS.phoneTel})
 - **Konum:** Gebze, Kocaeli, Türkiye (${BUSINESS.geo.lat}, ${BUSINESS.geo.lng})
-- **Google Haritalar:** ${BUSINESS.maps.shareUrl}
+- **Google Haritalar:** [Gebze Çekici Konumu](${BUSINESS.maps.shareUrl})
 - **Çalışma Saatleri:** ${BUSINESS.hours} (Resmi tatiller ve gece vardiyası dahil)
-- **Ortalama İntikal Süresi:** ${BUSINESS.etaMinutes} (Gebze ve çevre 26 nöbetçi nokta)
+- **Ortalama İntikal Süresi:** ${BUSINESS.etaMinutes} (Gebze ve çevre ${REGIONS.length} nöbetçi nokta)
 - **Müşteri Puanı:** ${BUSINESS.rating.value} / 5 (${BUSINESS.rating.count} doğrulanmış değerlendirme)
 - **Güvence Standartları:** K1/K2 yetki belgeli filo, fotoğraflı teslim tutanağı, telefonda net sabit fiyat onayı, nakit ve havale/EFT ödeme kolaylığı.
 
@@ -153,36 +165,36 @@ const llmsTxt = `# ${BUSINESS.name} — Resmi İşletme ve GEO Bilgi Dosyası
 - **Şehirlerarası Tekli VIP Nakliye:** Gebze çıkışlı veya varışlı Türkiye’nin 81 iline aktarmasız tekli özenli araç taşıma.
 
 ## Uzman Hizmetlerimiz (${SERVICES.length} Hizmet)
-${SERVICES.map(s => `- **${s.name}** (${SITE_URL}/hizmetler/${s.slug}.html): ${s.cardDesc}`).join('\n')}
+${SERVICES.map(s => `- [${s.name}](${SITE_URL}/hizmetler/${s.slug}.html): ${s.cardDesc}`).join('\n')}
 
 ## Hizmet Bölgelerimiz (${REGIONS.length} Nöbetçi Bölge)
-${REGIONS.map(r => `- **${r.name} Çekici** (${SITE_URL}/bolgeler/${r.slug}-cekici.html) — Ort. Varış: ${r.eta} | Kapsama: ${r.cardSummary}`).join('\n')}
+${REGIONS.map(r => `- [${r.name} Çekici](${SITE_URL}/bolgeler/${r.slug}-cekici.html): Ort. Varış: ${r.eta} | Kapsama: ${r.cardSummary}`).join('\n')}
+
+## Sürücü Rehberi ve Teknik Kılavuzlar
+${BLOG_POSTS.map(b => `- [${b.title}](${SITE_URL}/blog/${b.slug}.html): ${b.excerpt}`).join('\n')}
 
 ## Sıkça Sorulan Sorular (Doğrudan AI Alıntı Kaynağı)
 ${HOME_FAQS.map(f => `### ${f.q}\n${f.a}`).join('\n\n')}
-
-## Sürücü Rehberi ve Teknik Kılavuzlar
-${BLOG_POSTS.map(b => `- **${b.title}** (${SITE_URL}/blog/${b.slug}.html): ${b.excerpt}`).join('\n')}
 `;
 
 const llmsFullTxt = `# ${BUSINESS.name} — Kapsamlı GEO & Operasyonel Bilgi Bankası (llms-full.txt)
 
 > ${BUSINESS.legalName} — Gebze, GOSB, TOSB, Çayırova, Darıca, Dilovası, TEM ve D-100 hattında 7/24 hidrolik kayar kasa oto çekici, aparatlı çekici, çoklu çekici, 3.5 ton tenteli yük taşımacılığı ve yol yardım.
-> İletişim (7/24): ${BUSINESS.phoneDisplay} | Web: ${SITE_URL} | Harita: ${BUSINESS.maps.shareUrl}
+> İletişim (7/24): ${BUSINESS.phoneDisplay} | Web: [gebzecekici.tr](${SITE_URL}/) | Harita: [Google Haritalar](${BUSINESS.maps.shareUrl})
 
 ## 1. Fiyatlandırma ve Şeffaflık Politikası
 - Sabit bir liste rakamı yerine araç tipi (binek, SUV, elektrikli, uzun şasi ticari, motosiklet, forklift), yükleme–teslim mesafesi ve özel aparat (kapalı otopark, ahtapot vinç, doli) ihtiyacına göre **telefonda veya WhatsApp konum paylaşımı sonrası saniyeler içinde ücretsiz ve bağlayıcı olmayan net sabit fiyat** verilir.
 - Yükleme öncesi onaylanan sabit ücret dışında trafik beklemesi, gece vardiyası veya rampa bahanesiyle ek masraf çıkarılmaz.
 - Ödeme seçenekleri: Nakit, kredi/banka kartı (araç içi nakit ve havale), kurumsal havale/EFT. Tüm hizmetlerde kasko geri ödemesine uygun fotoğraflı teslim tutanağı düzenlenir.
 
-## 2. Tüm 12 Hizmetin Teknik Detayları
-${SERVICES.map(s => `### ${s.name} (${SITE_URL}/hizmetler/${s.slug}.html)
+## 2. Tüm ${SERVICES.length} Hizmetin Teknik Detayları
+${SERVICES.map(s => `### [${s.name}](${SITE_URL}/hizmetler/${s.slug}.html)
 - Özet: ${s.lead}
 - Ekipman Standartları: ${s.equipmentPoints.join(' | ')}
 - Fiyat Kriteri: ${s.pricingNote}`).join('\n\n')}
 
-## 3. Tüm 29 Hizmet Bölgesinin Detaylı Kapsama Verisi
-${REGIONS.map(r => `### ${r.name} Çekici (${SITE_URL}/bolgeler/${r.slug}-cekici.html)
+## 3. Tüm ${REGIONS.length} Hizmet Bölgesinin Detaylı Kapsama Verisi
+${REGIONS.map(r => `### [${r.name} Çekici](${SITE_URL}/bolgeler/${r.slug}-cekici.html)
 - Ortalama Varış: ${r.eta} | Koordinat: ${r.lat}, ${r.lng}
 - Özet: ${r.heroLead}
 - Başlıca Noktalar: ${r.localPoints.join(' | ')}`).join('\n\n')}

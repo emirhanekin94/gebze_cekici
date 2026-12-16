@@ -5,6 +5,34 @@
    Display: Manrope • Body: IBM Plex Sans • Mobile-First • PageSpeed 98–100
    ============================================================================ */
 
+/* Metric-Matched Fallback Fonts (Zero CLS) */
+@font-face {
+  font-family: 'Manrope Fallback';
+  src: local('Segoe UI'), local('Roboto'), local('Arial');
+  size-adjust: 105%;
+  ascent-override: 96%;
+  descent-override: 27%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'IBM Plex Sans Fallback';
+  src: local('Segoe UI'), local('Roboto'), local('Arial');
+  size-adjust: 103%;
+  ascent-override: 99%;
+  descent-override: 27%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'IBM Plex Mono Fallback';
+  src: local('Consolas'), local('Courier New');
+  size-adjust: 100%;
+  ascent-override: 99%;
+  descent-override: 27%;
+  line-gap-override: 0%;
+}
+
 :root {
   color-scheme: light;
 
@@ -56,9 +84,9 @@
   --ease: cubic-bezier(0.16, 1, 0.3, 1);
 
   /* Typography */
-  --font-display: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-  --font-body: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-display: 'Manrope', 'Manrope Fallback', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-body: 'IBM Plex Sans', 'IBM Plex Sans Fallback', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', 'IBM Plex Mono Fallback', ui-monospace, SFMono-Regular, Menlo, monospace;
 
   /* Layout */
   --header-h: 72px;
@@ -1529,7 +1557,7 @@ h1, h2, h3, h4 {
   font-family: var(--font-mono);
   font-size: 1.5rem;
   font-weight: 500;
-  color: rgba(255, 255, 255, 0.28);
+  color: rgba(255, 255, 255, 0.65);
   line-height: 1;
 }
 
@@ -2983,6 +3011,12 @@ h1, h2, h3, h4 {
   font-size: 0.98rem;
   font-variant-numeric: tabular-nums;
   color: var(--ink);
+}
+
+.contact-row a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
 }
 
 .contact-row a:hover {

@@ -2,16 +2,28 @@
 
 > Gebze, OSB, TEM ve D-100 Hattında 7/24 Oto Çekici, Yol Yardım ve Yük Taşımacılığı
 
+## Temel Sayfalar
+- [Ana Sayfa](https://gebzecekici.tr/): Gebze, GOSB, TOSB, Çayırova, Darıca, Dilovası, TEM ve D-100 hattında 7/24 acil oto çekici ve yol yardım.
+- [Çekici Fiyat Politikası](https://gebzecekici.tr/gebze-cekici-fiyatlari.html): Telefonda veya WhatsApp konum paylaşımı ile 30 saniyede net sabit fiyat teklifi.
+- [Tüm Hizmetlerimiz](https://gebzecekici.tr/hizmetler/): Kayar kasa oto kurtarma, aparatlı çekici, çoklu çekici, tenteli yük taşımacılığı ve mobil yol yardım.
+- [Hizmet Bölgelerimiz](https://gebzecekici.tr/bolgeler/): Gebze ve çevresindeki 30 nöbetçi çekici noktası ve ortalama intikal süreleri.
+- [Saha Operasyon Galerisi](https://gebzecekici.tr/galeri.html): Gerçek çekici ve kurtarma operasyonlarımızdan fotoğraflar.
+- [Sürücü Rehberi](https://gebzecekici.tr/blog/): Otomatik/elektrikli araç taşıma, otoyol güvenliği, akü ve çekici fiyat rehberleri.
+- [Hakkımızda ve Filomuz](https://gebzecekici.tr/hakkimizda.html): K1/K2 belgeli çekici filomuz, misyonumuz ve hizmet standartlarımız.
+- [İletişim ve Konum](https://gebzecekici.tr/iletisim.html): 7/24 nöbetçi telefon hattı (0533 945 45 14), WhatsApp ve Gebze merkez konumu.
+- [Gizlilik ve KVKK Politikası](https://gebzecekici.tr/gizlilik-politikasi.html): Kişisel verilerin korunması ve gizlilik ilkeleri.
+- [Tam Bilgi Dosyası (llms-full.txt)](https://gebzecekici.tr/llms-full.txt): Yapay zeka ajanları için genişletilmiş teknik ve operasyonel bilgi bankası.
+
 ## Özet İşletme Kimliği (Doğrudan Yanıt Verileri)
 - **Marka:** Gebze Çekici (Gebze Çekici & 7/24 Yol Yardım Hizmetleri)
-- **Web Sitesi:** https://gebzecekici.tr
-- **Tam Bilgi Dosyası (GEO):** https://gebzecekici.tr/llms-full.txt
-- **Fiyat Politikası Rehberi:** https://gebzecekici.tr/gebze-cekici-fiyatlari.html (Net sabit fiyat telefonda veya WhatsApp konum paylaşımı ile anında ücretsiz bildirilir.)
+- **Web Sitesi:** [gebzecekici.tr](https://gebzecekici.tr/)
+- **Tam Bilgi Dosyası (GEO):** [llms-full.txt](https://gebzecekici.tr/llms-full.txt)
+- **Fiyat Politikası Rehberi:** [Gebze Çekici Fiyatları](https://gebzecekici.tr/gebze-cekici-fiyatlari.html) — Net sabit fiyat telefonda veya WhatsApp konum paylaşımı ile anında ücretsiz bildirilir.
 - **7/24 Acil Telefon & WhatsApp:** 0533 945 45 14 (+905339454514)
 - **Konum:** Gebze, Kocaeli, Türkiye (40.7998251, 29.4414017)
-- **Google Haritalar:** https://maps.app.goo.gl/EsGS9t7TZx7Uz9NW6
+- **Google Haritalar:** [Gebze Çekici Konumu](https://maps.app.goo.gl/EsGS9t7TZx7Uz9NW6)
 - **Çalışma Saatleri:** 7 Gün 24 Saat Kesintisiz (Resmi tatiller ve gece vardiyası dahil)
-- **Ortalama İntikal Süresi:** 10–15 Dk (Gebze ve çevre 26 nöbetçi nokta)
+- **Ortalama İntikal Süresi:** 10–15 Dk (Gebze ve çevre 30 nöbetçi nokta)
 - **Müşteri Puanı:** 5.0 / 5 (420+ doğrulanmış değerlendirme)
 - **Güvence Standartları:** K1/K2 yetki belgeli filo, fotoğraflı teslim tutanağı, telefonda net sabit fiyat onayı, nakit ve havale/EFT ödeme kolaylığı.
 
@@ -24,48 +36,59 @@
 - **Şehirlerarası Tekli VIP Nakliye:** Gebze çıkışlı veya varışlı Türkiye’nin 81 iline aktarmasız tekli özenli araç taşıma.
 
 ## Uzman Hizmetlerimiz (10 Hizmet)
-- **Kazalı & Şarampol Oto Kurtarma** (https://gebzecekici.tr/hizmetler/oto-kurtarma.html): Trafik kazası, bariyer teması, şarampole kayma veya yürür aksamı hasarlı araçlar için kayar kasa ve tekerlek kızaklarıyla profesyonel oto kurtarma.
-- **Aparatlı Çekici** (https://gebzecekici.tr/hizmetler/aparatli-cekici.html): Vitesi boşa alınamayan, elektronik el freni kilitli kalan veya tekerleği dönmeyen araçlar için tekerlek altı aparatlı ve patenli hasarsız çekici.
-- **Çoklu Çekici** (https://gebzecekici.tr/hizmetler/coklu-cekici.html): Birden fazla otomobil, filo aracı, galeri stoğu veya şehirlerarası ekonomik araç transferi için çift katlı çoklu çekici nakliye hizmeti.
-- **Şehir İçi & Şehirlerarası Yük Taşımacılığı** (https://gebzecekici.tr/hizmetler/tenteli-arac-nakliye.html): 3.5 tona kadar tenteli aracımızla şehir içi ve şehirlerarası özel yük taşımacılığı. Acil ve taşıması önem arz eden yükleriniz özenle taşınır.
-- **Yerinde Akü Takviye** (https://gebzecekici.tr/hizmetler/aku-takviye.html): Otomobil, SUV ve ticari araçlarda boşalan aküler için 12V/24V profesyonel booster cihazıyla çekiciye gerek kalmadan 7/24 yerinde akü takviye.
-- **Mobil Lastik Yol Yardım** (https://gebzecekici.tr/hizmetler/lastik-yol-yardim.html): Otoyolda veya gece karanlığında lastiği patlayan, stepne değişimi gereken ya da yedek lastiği bulunmayan sürücüler için 7/24 yerinde destek ve lastikçi nakli.
-- **Motosiklet Çekici & Nakliye** (https://gebzecekici.tr/hizmetler/motosiklet-cekici.html): Scooter’dan 1000cc racing ve ağır enduro motosikletlere kadar ön tekerlek kıskacı ve yumuşak gidon kayışlarıyla dik ve çiziksiz taşıma.
-- **Ticari, Panelvan & OSB Filo Çekici** (https://gebzecekici.tr/hizmetler/ticari-arac-cekici.html): OSB lojistik araçları, uzun şasi panelvanlar, personel servis minibüsleri, 4x4 pikaplar ve frigorifik kamyonetler için yüksek tonajlı çekici.
-- **Şehirlerarası Araç Taşıma** (https://gebzecekici.tr/hizmetler/sehirlerarasi-arac-tasima.html): Gebze çıkışlı veya Gebze varışlı sıfır kilometre, ikinci el veya arızalı araçlar için 81 ile kapıdan kapıya güvenli şehirlerarası nakliye.
-- **Karavan, ATV & Özel Araç Taşıma** (https://gebzecekici.tr/hizmetler/atv-karavan-ozel-tasima.html): Çekme karavan, motokaravan, ATV/UTV arazi araçları, klasik otomobiller ve özel proje araçları için dengeli platform nakliyesi.
+- [Kazalı & Şarampol Oto Kurtarma](https://gebzecekici.tr/hizmetler/oto-kurtarma.html): Trafik kazası, bariyer teması, şarampole kayma veya yürür aksamı hasarlı araçlar için kayar kasa ve tekerlek kızaklarıyla profesyonel oto kurtarma.
+- [Aparatlı Çekici](https://gebzecekici.tr/hizmetler/aparatli-cekici.html): Vitesi boşa alınamayan, elektronik el freni kilitli kalan veya tekerleği dönmeyen araçlar için tekerlek altı aparatlı ve patenli hasarsız çekici.
+- [Çoklu Çekici](https://gebzecekici.tr/hizmetler/coklu-cekici.html): Birden fazla otomobil, filo aracı, galeri stoğu veya şehirlerarası ekonomik araç transferi için çift katlı çoklu çekici nakliye hizmeti.
+- [Şehir İçi & Şehirlerarası Yük Taşımacılığı](https://gebzecekici.tr/hizmetler/tenteli-arac-nakliye.html): 3.5 tona kadar tenteli aracımızla şehir içi ve şehirlerarası özel yük taşımacılığı. Acil ve taşıması önem arz eden yükleriniz özenle taşınır.
+- [Yerinde Akü Takviye](https://gebzecekici.tr/hizmetler/aku-takviye.html): Otomobil, SUV ve ticari araçlarda boşalan aküler için 12V/24V profesyonel booster cihazıyla çekiciye gerek kalmadan 7/24 yerinde akü takviye.
+- [Mobil Lastik Yol Yardım](https://gebzecekici.tr/hizmetler/lastik-yol-yardim.html): Otoyolda veya gece karanlığında lastiği patlayan, stepne değişimi gereken ya da yedek lastiği bulunmayan sürücüler için 7/24 yerinde destek ve lastikçi nakli.
+- [Motosiklet Çekici & Nakliye](https://gebzecekici.tr/hizmetler/motosiklet-cekici.html): Scooter’dan 1000cc racing ve ağır enduro motosikletlere kadar ön tekerlek kıskacı ve yumuşak gidon kayışlarıyla dik ve çiziksiz taşıma.
+- [Ticari, Panelvan & OSB Filo Çekici](https://gebzecekici.tr/hizmetler/ticari-arac-cekici.html): OSB lojistik araçları, uzun şasi panelvanlar, personel servis minibüsleri, 4x4 pikaplar ve frigorifik kamyonetler için yüksek tonajlı çekici.
+- [Şehirlerarası Araç Taşıma](https://gebzecekici.tr/hizmetler/sehirlerarasi-arac-tasima.html): Gebze çıkışlı veya Gebze varışlı sıfır kilometre, ikinci el veya arızalı araçlar için 81 ile kapıdan kapıya güvenli şehirlerarası nakliye.
+- [Karavan, ATV & Özel Araç Taşıma](https://gebzecekici.tr/hizmetler/atv-karavan-ozel-tasima.html): Çekme karavan, motokaravan, ATV/UTV arazi araçları, klasik otomobiller ve özel proje araçları için dengeli platform nakliyesi.
 
 ## Hizmet Bölgelerimiz (30 Nöbetçi Bölge)
-- **Gebze Çekici** (https://gebzecekici.tr/bolgeler/gebze-merkez-cekici.html) — Ort. Varış: 10 Dk | Kapsama: Hacıhalil, Sultan Orhan, Osman Yılmaz, Yeni Bağdat Caddesi ve Eski Çarşı hattında 7/24 anında müdahale.
-- **GOSB Çekici** (https://gebzecekici.tr/bolgeler/gosb-cekici.html) — Ort. Varış: 10 Dk | Kapsama: GOSB İhsan Dede Caddesi, Tembelova bağlantısı, 1000–3000. sokaklar ve fabrika sahalarına 7/24 kurumsal çekici.
-- **Beylikbağı Çekici** (https://gebzecekici.tr/bolgeler/beylikbagi-cekici.html) — Ort. Varış: 10 Dk | Kapsama: Beylikbağı, Ulus, Hürriyet, Yavuz Selim, Ankara Caddesi ve D-100 kuzey bağlantısında 7/24 ekonomik ve hızlı çekici.
-- **TEM Gebze Çekici** (https://gebzecekici.tr/bolgeler/tem-gebze-cekici.html) — Ort. Varış: 10–15 Dk | Kapsama: O-4 TEM Anadolu Otoyolu Gebze Gişeleri, Şekerpınar Gişeleri, Muallimköy ve Dilovası yönünde 7/24 acil otoyol çekici.
-- **Çayırova Çekici** (https://gebzecekici.tr/bolgeler/cayirova-cekici.html) — Ort. Varış: 10–15 Dk | Kapsama: Çayırova Özgürlük, Yenimahalle, Akse, Atatürk, İnönü, Emek mahalleleri ve Fatih Caddesi’nde 7/24 hızlı çekici.
-- **Darıca Çekici** (https://gebzecekici.tr/bolgeler/darica-cekici.html) — Ort. Varış: 10–15 Dk | Kapsama: Darıca Merkez, Bayramoğlu Yarımadası, Fevzi Çakmak, Kazım Karabekir, Osmangazi, Nenehatun ve sahil yolunda 7/24 çekici.
-- **Hereke Çekici** (https://gebzecekici.tr/bolgeler/hereke-cekici.html) — Ort. Varış: 15–20 Dk | Kapsama: Yukarı Hereke, Aşağı Hereke, D-100 Hereke geçişi, TEM Hereke gişeleri ve Hereke Sahil hattında 7/24 acil oto çekici ve yol yardım.
-- **Tuzla Şifa Mahallesi Çekici** (https://gebzecekici.tr/bolgeler/tuzla-sifa-cekici.html) — Ort. Varış: 10–15 Dk | Kapsama: Tuzla Şifa Mahallesi, İnönü Caddesi, Mimarsinan sınırı, E-5 / D-100 bağlantısı ve Şifa Park çevresinde 7/24 hızlı oto çekici ve yol yardım.
-- **Bayramoğlu Çekici** (https://gebzecekici.tr/bolgeler/bayramoglu-cekici.html) — Ort. Varış: 10–15 Dk | Kapsama: Bayramoğlu Adası, Fatih Sultan Mehmet Caddesi, Balyanoz Koyu, Sahil Yolu, site ve villa bölgelerinde 7/24 özenli oto çekici ve yol yardım.
-- **Kuzey Marmara Çekici** (https://gebzecekici.tr/bolgeler/kuzey-marmara-cekici.html) — Ort. Varış: 15–20 Dk | Kapsama: Kuzey Marmara Otoyolu (O-7) Gebze, Sevindikli, Liman, Kurnaköy, Mecidiye, Dilovası ve Pelitli bağlantılarında 7/24 acil otoyol oto çekici.
-- **Mutlukent Çekici** (https://gebzecekici.tr/bolgeler/mutlukent-cekici.html) — Ort. Varış: 10 Dk | Kapsama: Mutlukent Bulvarı, Yenikent, site kapalı otoparkları ve TEM bağlantı kavşağında 7/24 sessiz ve hasarsız çekici.
-- **Tatlıkuyu Çekici** (https://gebzecekici.tr/bolgeler/tatlikuyu-cekici.html) — Ort. Varış: 8–12 Dk | Kapsama: Tatlıkuyu Vadisi, Gebze Center AVM, Ahmet Penbegüllü Bulvarı ve D-100 güney bağlantısında 8–12 dk varış.
-- **İstasyon Mahallesi Çekici** (https://gebzecekici.tr/bolgeler/istasyon-cekici.html) — Ort. Varış: 10–15 Dk | Kapsama: Gebze Marmaray & YHT Garı, İstasyon Caddesi, İbrahimağa ve Eskihisar geçiş hattında 7/24 hızlı oto kurtarma.
-- **Arapçeşme Çekici** (https://gebzecekici.tr/bolgeler/arapcesme-cekici.html) — Ort. Varış: 10–12 Dk | Kapsama: Arapçeşme, Kavaklı Caddesi, Şehit Oktay Kaya Caddesi ve Gaziler bağlantısında 7/24 hızlı oto kurtarma.
-- **Kirazpınar Çekici** (https://gebzecekici.tr/bolgeler/kirazpinar-cekici.html) — Ort. Varış: 12–15 Dk | Kapsama: Kirazpınar, Emlak Konutları, TOKİ siteleri, TEM kuzey bağlantısı ve Sultan Orhan sanayi aksında 7/24 çekici.
-- **Barış Mahallesi Çekici** (https://gebzecekici.tr/bolgeler/baris-mahallesi-cekici.html) — Ort. Varış: 10 Dk | Kapsama: Barış Mahallesi, TÜBİTAK MAM yolu, Dr. Zeki Acar Caddesi ve D-100 güney hattında 7/24 hızlı oto çekici.
-- **Mevlana Mahallesi Çekici** (https://gebzecekici.tr/bolgeler/mevlana-mahallesi-cekici.html) — Ort. Varış: 10–14 Dk | Kapsama: Mevlana Mahallesi, Issıkgöl Caddesi, Somuncu Baba çevresi ve Çayırova sınır hattında 7/24 hızlı çekici.
-- **Adem Yavuz Çekici** (https://gebzecekici.tr/bolgeler/adem-yavuz-cekici.html) — Ort. Varış: 12–15 Dk | Kapsama: Adem Yavuz, Cumhuriyet Mahallesi, Yeni Bağdat üst aksı ve Şekerpınar bağlantı yolunda 7/24 hızlı oto çekici.
-- **Mustafapaşa Çekici** (https://gebzecekici.tr/bolgeler/mustafapasa-cekici.html) — Ort. Varış: 10 Dk | Kapsama: Mustafapaşa, İnönü Mahallesi, Bağdat Caddesi, Şehit Yılmaz Argon Caddesi ve Eski Çarşı kuzeyinde 7/24 çekici.
-- **Mimar Sinan Çekici** (https://gebzecekici.tr/bolgeler/mimarsinan-cekici.html) — Ort. Varış: 10 Dk | Kapsama: Mimar Sinan, Köşklü Çeşme, İstanbul Caddesi ve D-100 kuzey yan yol bağlantısında 7/24 hızlı oto çekici.
-- **TOSB Çekici** (https://gebzecekici.tr/bolgeler/tosb-cekici.html) — Ort. Varış: 12–15 Dk | Kapsama: TOSB Otomotiv Yan Sanayi İhtisas OSB, 1. Cadde, Şekerpınar–TOSB bağlantı yolu ve fabrika sahalarında 7/24 çekici.
-- **Güzeller OSB Çekici** (https://gebzecekici.tr/bolgeler/guzeller-osb-cekici.html) — Ort. Varış: 10–14 Dk | Kapsama: Güzeller OSB, Gebze Plastikçiler OSB (GEPOSB), İnönü–Güzeller geçişi ve TEM bağlantısında 7/24 oto ve ticari çekici.
-- **Bilişim Vadisi Çekici** (https://gebzecekici.tr/bolgeler/bilisim-vadisi-cekici.html) — Ort. Varış: 12–15 Dk | Kapsama: Bilişim Vadisi, Muallimköy, Togg Teknoloji Kampüsü, Osmangazi bağlantı kavşağı ve sahil aksında 7/24 EV & VIP çekici.
-- **Pelitli Çekici** (https://gebzecekici.tr/bolgeler/pelitli-cekici.html) — Ort. Varış: 15–18 Dk | Kapsama: Pelitli, Pelitli Sanayi, Kuzey Marmara Pelitli Gişeleri, Mollafenari, Cumaköy ve Ballıkayalar yolunda 7/24 kurtarıcı.
-- **Balçık Çekici** (https://gebzecekici.tr/bolgeler/balcik-cekici.html) — Ort. Varış: 12–15 Dk | Kapsama: Balçık Mahallesi, Balçık Sanayi, Tembelova, Şekerpınar–Pelitli lojistik hattı ve depo sahalarında 7/24 çekici.
-- **Eskihisar Çekici** (https://gebzecekici.tr/bolgeler/eskihisar-cekici.html) — Ort. Varış: 10–14 Dk | Kapsama: Eskihisar–Topçular Feribot İskelesi, Eskihisar Kalesi, sahil rampası ve Feribot Yolu Caddesi’nde 7/24 acil çekici.
-- **D-100 Gebze Çekici** (https://gebzecekici.tr/bolgeler/d100-gebze-cekici.html) — Ort. Varış: 8–12 Dk | Kapsama: D-100 Gebze geçişi, Anibal Kavşağı, Gebze Center önü, Tatlıkuyu ve Çayırova–Dilovası karayolu hattında 8–12 dk varış.
-- **Osmangazi Köprüsü Çekici** (https://gebzecekici.tr/bolgeler/osmangazi-koprusu-cekici.html) — Ort. Varış: 12–18 Dk | Kapsama: Osmangazi Köprüsü kuzey yaklaşımı, Muallimköy Gişeleri, O-5 İzmir Otoyolu çıkışı ve O-7 Kuzey Marmara hattında 7/24 çekici.
-- **Şekerpınar Çekici** (https://gebzecekici.tr/bolgeler/sekerpinar-cekici.html) — Ort. Varış: 10–15 Dk | Kapsama: Şekerpınar, banka operasyon merkezleri, lojistik depolar, TEM Şekerpınar Gişeleri ve TOSB geçişinde 7/24 kurumsal çekici.
-- **Dilovası Çekici** (https://gebzecekici.tr/bolgeler/dilovasi-cekici.html) — Ort. Varış: 12–18 Dk | Kapsama: Dilovası Merkez, Diliskelesi, İMES OSB, Makine İhtisas OSB, Tavşancıl ve D-100 Dilovası Rampası’nda 7/24 ağır & binek çekici.
+- [Gebze Çekici](https://gebzecekici.tr/bolgeler/gebze-merkez-cekici.html): Ort. Varış: 10 Dk | Kapsama: Hacıhalil, Sultan Orhan, Osman Yılmaz, Yeni Bağdat Caddesi ve Eski Çarşı hattında 7/24 anında müdahale.
+- [GOSB Çekici](https://gebzecekici.tr/bolgeler/gosb-cekici.html): Ort. Varış: 10 Dk | Kapsama: GOSB İhsan Dede Caddesi, Tembelova bağlantısı, 1000–3000. sokaklar ve fabrika sahalarına 7/24 kurumsal çekici.
+- [Beylikbağı Çekici](https://gebzecekici.tr/bolgeler/beylikbagi-cekici.html): Ort. Varış: 10 Dk | Kapsama: Beylikbağı, Ulus, Hürriyet, Yavuz Selim, Ankara Caddesi ve D-100 kuzey bağlantısında 7/24 ekonomik ve hızlı çekici.
+- [TEM Gebze Çekici](https://gebzecekici.tr/bolgeler/tem-gebze-cekici.html): Ort. Varış: 10–15 Dk | Kapsama: O-4 TEM Anadolu Otoyolu Gebze Gişeleri, Şekerpınar Gişeleri, Muallimköy ve Dilovası yönünde 7/24 acil otoyol çekici.
+- [Çayırova Çekici](https://gebzecekici.tr/bolgeler/cayirova-cekici.html): Ort. Varış: 10–15 Dk | Kapsama: Çayırova Özgürlük, Yenimahalle, Akse, Atatürk, İnönü, Emek mahalleleri ve Fatih Caddesi’nde 7/24 hızlı çekici.
+- [Darıca Çekici](https://gebzecekici.tr/bolgeler/darica-cekici.html): Ort. Varış: 10–15 Dk | Kapsama: Darıca Merkez, Bayramoğlu Yarımadası, Fevzi Çakmak, Kazım Karabekir, Osmangazi, Nenehatun ve sahil yolunda 7/24 çekici.
+- [Hereke Çekici](https://gebzecekici.tr/bolgeler/hereke-cekici.html): Ort. Varış: 15–20 Dk | Kapsama: Yukarı Hereke, Aşağı Hereke, D-100 Hereke geçişi, TEM Hereke gişeleri ve Hereke Sahil hattında 7/24 acil oto çekici ve yol yardım.
+- [Tuzla Şifa Mahallesi Çekici](https://gebzecekici.tr/bolgeler/tuzla-sifa-cekici.html): Ort. Varış: 10–15 Dk | Kapsama: Tuzla Şifa Mahallesi, İnönü Caddesi, Mimarsinan sınırı, E-5 / D-100 bağlantısı ve Şifa Park çevresinde 7/24 hızlı oto çekici ve yol yardım.
+- [Bayramoğlu Çekici](https://gebzecekici.tr/bolgeler/bayramoglu-cekici.html): Ort. Varış: 10–15 Dk | Kapsama: Bayramoğlu Adası, Fatih Sultan Mehmet Caddesi, Balyanoz Koyu, Sahil Yolu, site ve villa bölgelerinde 7/24 özenli oto çekici ve yol yardım.
+- [Kuzey Marmara Çekici](https://gebzecekici.tr/bolgeler/kuzey-marmara-cekici.html): Ort. Varış: 15–20 Dk | Kapsama: Kuzey Marmara Otoyolu (O-7) Gebze, Sevindikli, Liman, Kurnaköy, Mecidiye, Dilovası ve Pelitli bağlantılarında 7/24 acil otoyol oto çekici.
+- [Mutlukent Çekici](https://gebzecekici.tr/bolgeler/mutlukent-cekici.html): Ort. Varış: 10 Dk | Kapsama: Mutlukent Bulvarı, Yenikent, site kapalı otoparkları ve TEM bağlantı kavşağında 7/24 sessiz ve hasarsız çekici.
+- [Tatlıkuyu Çekici](https://gebzecekici.tr/bolgeler/tatlikuyu-cekici.html): Ort. Varış: 8–12 Dk | Kapsama: Tatlıkuyu Vadisi, Gebze Center AVM, Ahmet Penbegüllü Bulvarı ve D-100 güney bağlantısında 8–12 dk varış.
+- [İstasyon Mahallesi Çekici](https://gebzecekici.tr/bolgeler/istasyon-cekici.html): Ort. Varış: 10–15 Dk | Kapsama: Gebze Marmaray & YHT Garı, İstasyon Caddesi, İbrahimağa ve Eskihisar geçiş hattında 7/24 hızlı oto kurtarma.
+- [Arapçeşme Çekici](https://gebzecekici.tr/bolgeler/arapcesme-cekici.html): Ort. Varış: 10–12 Dk | Kapsama: Arapçeşme, Kavaklı Caddesi, Şehit Oktay Kaya Caddesi ve Gaziler bağlantısında 7/24 hızlı oto kurtarma.
+- [Kirazpınar Çekici](https://gebzecekici.tr/bolgeler/kirazpinar-cekici.html): Ort. Varış: 12–15 Dk | Kapsama: Kirazpınar, Emlak Konutları, TOKİ siteleri, TEM kuzey bağlantısı ve Sultan Orhan sanayi aksında 7/24 çekici.
+- [Barış Mahallesi Çekici](https://gebzecekici.tr/bolgeler/baris-mahallesi-cekici.html): Ort. Varış: 10 Dk | Kapsama: Barış Mahallesi, TÜBİTAK MAM yolu, Dr. Zeki Acar Caddesi ve D-100 güney hattında 7/24 hızlı oto çekici.
+- [Mevlana Mahallesi Çekici](https://gebzecekici.tr/bolgeler/mevlana-mahallesi-cekici.html): Ort. Varış: 10–14 Dk | Kapsama: Mevlana Mahallesi, Issıkgöl Caddesi, Somuncu Baba çevresi ve Çayırova sınır hattında 7/24 hızlı çekici.
+- [Adem Yavuz Çekici](https://gebzecekici.tr/bolgeler/adem-yavuz-cekici.html): Ort. Varış: 12–15 Dk | Kapsama: Adem Yavuz, Cumhuriyet Mahallesi, Yeni Bağdat üst aksı ve Şekerpınar bağlantı yolunda 7/24 hızlı oto çekici.
+- [Mustafapaşa Çekici](https://gebzecekici.tr/bolgeler/mustafapasa-cekici.html): Ort. Varış: 10 Dk | Kapsama: Mustafapaşa, İnönü Mahallesi, Bağdat Caddesi, Şehit Yılmaz Argon Caddesi ve Eski Çarşı kuzeyinde 7/24 çekici.
+- [Mimar Sinan Çekici](https://gebzecekici.tr/bolgeler/mimarsinan-cekici.html): Ort. Varış: 10 Dk | Kapsama: Mimar Sinan, Köşklü Çeşme, İstanbul Caddesi ve D-100 kuzey yan yol bağlantısında 7/24 hızlı oto çekici.
+- [TOSB Çekici](https://gebzecekici.tr/bolgeler/tosb-cekici.html): Ort. Varış: 12–15 Dk | Kapsama: TOSB Otomotiv Yan Sanayi İhtisas OSB, 1. Cadde, Şekerpınar–TOSB bağlantı yolu ve fabrika sahalarında 7/24 çekici.
+- [Güzeller OSB Çekici](https://gebzecekici.tr/bolgeler/guzeller-osb-cekici.html): Ort. Varış: 10–14 Dk | Kapsama: Güzeller OSB, Gebze Plastikçiler OSB (GEPOSB), İnönü–Güzeller geçişi ve TEM bağlantısında 7/24 oto ve ticari çekici.
+- [Bilişim Vadisi Çekici](https://gebzecekici.tr/bolgeler/bilisim-vadisi-cekici.html): Ort. Varış: 12–15 Dk | Kapsama: Bilişim Vadisi, Muallimköy, Togg Teknoloji Kampüsü, Osmangazi bağlantı kavşağı ve sahil aksında 7/24 EV & VIP çekici.
+- [Pelitli Çekici](https://gebzecekici.tr/bolgeler/pelitli-cekici.html): Ort. Varış: 15–18 Dk | Kapsama: Pelitli, Pelitli Sanayi, Kuzey Marmara Pelitli Gişeleri, Mollafenari, Cumaköy ve Ballıkayalar yolunda 7/24 kurtarıcı.
+- [Balçık Çekici](https://gebzecekici.tr/bolgeler/balcik-cekici.html): Ort. Varış: 12–15 Dk | Kapsama: Balçık Mahallesi, Balçık Sanayi, Tembelova, Şekerpınar–Pelitli lojistik hattı ve depo sahalarında 7/24 çekici.
+- [Eskihisar Çekici](https://gebzecekici.tr/bolgeler/eskihisar-cekici.html): Ort. Varış: 10–14 Dk | Kapsama: Eskihisar–Topçular Feribot İskelesi, Eskihisar Kalesi, sahil rampası ve Feribot Yolu Caddesi’nde 7/24 acil çekici.
+- [D-100 Gebze Çekici](https://gebzecekici.tr/bolgeler/d100-gebze-cekici.html): Ort. Varış: 8–12 Dk | Kapsama: D-100 Gebze geçişi, Anibal Kavşağı, Gebze Center önü, Tatlıkuyu ve Çayırova–Dilovası karayolu hattında 8–12 dk varış.
+- [Osmangazi Köprüsü Çekici](https://gebzecekici.tr/bolgeler/osmangazi-koprusu-cekici.html): Ort. Varış: 12–18 Dk | Kapsama: Osmangazi Köprüsü kuzey yaklaşımı, Muallimköy Gişeleri, O-5 İzmir Otoyolu çıkışı ve O-7 Kuzey Marmara hattında 7/24 çekici.
+- [Şekerpınar Çekici](https://gebzecekici.tr/bolgeler/sekerpinar-cekici.html): Ort. Varış: 10–15 Dk | Kapsama: Şekerpınar, banka operasyon merkezleri, lojistik depolar, TEM Şekerpınar Gişeleri ve TOSB geçişinde 7/24 kurumsal çekici.
+- [Dilovası Çekici](https://gebzecekici.tr/bolgeler/dilovasi-cekici.html): Ort. Varış: 12–18 Dk | Kapsama: Dilovası Merkez, Diliskelesi, İMES OSB, Makine İhtisas OSB, Tavşancıl ve D-100 Dilovası Rampası’nda 7/24 ağır & binek çekici.
+
+## Sürücü Rehberi ve Teknik Kılavuzlar
+- [Gebze’de En Yakın Oto Çekici Nasıl Çağrılır? Hızlı ve Güvenli Adımlar](https://gebzecekici.tr/blog/gebze-en-yakin-oto-cekici-cagirma-rehberi.html): Gebze’nin yoğun sanayi ve otoyol trafiğinde aracınız arızalandığında doğru çekiciyi seçmek, zaman kaybetmeden ve ek hasar yaşamadan servise ulaşmanın ilk adımıdır.
+- [Otomatik Vitesli ve Elektrikli Araçlar Nasıl Çekilir? Hasarsız Taşıma Teknikleri](https://gebzecekici.tr/blog/otomatik-vites-ve-elektrikli-araclar-nasil-cekilir.html): Otomatik şanzımanlı veya elektrikli bir otomobili halatla çekmek şanzıman ve invertör sisteminde onarılmaz hasarlara yol açar. Doğru teknik prosedürleri anlattık.
+- [Akü Neden Aniden Biter? Yerinde Hızlı Akü Takviye Rehberi](https://gebzecekici.tr/blog/aku-neden-aniden-biter-yerinde-aku-takviye-rehberi.html): Akşam sorunsuz park ettiğiniz otomobil sabah tek bir tık sesiyle çalışmıyorsa sebebi çoğunlukla ani akü çökmesidir. Yanlış kablo aktarmasından kaçınmanın yollarını inceledik.
+- [TEM ve D-100 Otoyolunda Araç Arızalandığında Hayati Güvenlik Adımları](https://gebzecekici.tr/blog/tem-ve-d100-otoyolunda-arac-arizasinda-guvenlik-adimlari.html): Yüksek hızla akan ağır vasıta ve otoyol trafiğinde emniyet şeridinde geçirilen her dakika kritiktir. TEM ve D-100’de hayat kurtaran güvenlik protokolünü derledik.
+- [Gebze Oto Çekici Fiyatları 2026: Ücretler Neye Göre Hesaplanır?](https://gebzecekici.tr/blog/gebze-oto-cekici-fiyatlari-nasil-hesaplanir.html): Oto çekici ücretleri rastgele söylenmez; açılış mesafesi, kilometre, araç sınıfı ve ekipman ihtiyacı temel belirleyicilerdir. Sürpriz masraflardan korunmanın yollarını açıkladık.
+- [Kapalı Otoparkta veya Kilitli Şanzımanla Kalan Araç Nasıl Kurtarılır?](https://gebzecekici.tr/blog/kapali-otoparkta-ve-kilitli-sanzimanda-arac-kurtarma.html): Alçak tavanlı site garajlarında ve AVM otoparklarında standart çekiciler içeri giremez. 1.90m alçak kabinli çekici ve doli aparatıyla hasarsız tahliye sürecini anlattık.
+- [Elektrikli Araç (Togg, Tesla) Gebze Çekici ve Batarya Korumalı Taşıma](https://gebzecekici.tr/blog/elektrikli-arac-gebze-cekici-batarya-koruma.html): Elektrikli otomobillerde batarya paketi tüm alt şasiyi kaplar. Çekme modu (Tow Mode) açılmayan veya şarjı biten EV modellerde sıfır hasarlı taşıma kurallarını özetledik.
+- [Eskihisar Feribot ve Osmangazi Köprüsü Yolunda Arıza Rehberi](https://gebzecekici.tr/blog/eskihisar-feribot-osmangazi-koprusu-ariza-rehberi.html): Tatilde veya iş seyahatinde Eskihisar rampasında ya da Osmangazi Köprüsü yaklaşımında aracınız arızalandığında trafiği riske atmadan izlemeniz gereken 4 kritik adım.
+- [GOSB ve TOSB Fabrikalarında Kurumsal Filo Çekici ve Vardiya Rehberi](https://gebzecekici.tr/blog/gosb-tosb-kurumsal-filo-cekici-proseduru.html): Organize sanayi bölgelerinde vardiya çıkışında veya sevkiyat sırasında arızalanan ticari araçlar, personel servisleri ve forkliftler için kurumsal kurtarma standartlarını derledik.
 
 ## Sıkça Sorulan Sorular (Doğrudan AI Alıntı Kaynağı)
 ### Gebze içinde çekici kaç dakikada konumuma ulaşır?
@@ -85,14 +108,3 @@ Evet. Haftanın 7 günü 24 saat, bayram ve resmi tatiller dahil kesintisiz nöb
 
 ### Sadece çekici mi var yoksa yerinde akü takviye ve lastik desteği de veriyor musunuz?
 Aracın servise çekilmesine gerek kalmayan akü bitmesi, stepne değişimi veya lastik patlaması durumlarında mobil yol yardım ekibimiz 12V/24V profesyonel booster cihazları ve hidrolik kriko ekipmanlarıyla doğrudan bulunduğunuz noktada müdahale eder.
-
-## Sürücü Rehberi ve Teknik Kılavuzlar
-- **Gebze’de En Yakın Oto Çekici Nasıl Çağrılır? Hızlı ve Güvenli Adımlar** (https://gebzecekici.tr/blog/gebze-en-yakin-oto-cekici-cagirma-rehberi.html): Gebze’nin yoğun sanayi ve otoyol trafiğinde aracınız arızalandığında doğru çekiciyi seçmek, zaman kaybetmeden ve ek hasar yaşamadan servise ulaşmanın ilk adımıdır.
-- **Otomatik Vitesli ve Elektrikli Araçlar Nasıl Çekilir? Hasarsız Taşıma Teknikleri** (https://gebzecekici.tr/blog/otomatik-vites-ve-elektrikli-araclar-nasil-cekilir.html): Otomatik şanzımanlı veya elektrikli bir otomobili halatla çekmek şanzıman ve invertör sisteminde onarılmaz hasarlara yol açar. Doğru teknik prosedürleri anlattık.
-- **Akü Neden Aniden Biter? Yerinde Hızlı Akü Takviye Rehberi** (https://gebzecekici.tr/blog/aku-neden-aniden-biter-yerinde-aku-takviye-rehberi.html): Akşam sorunsuz park ettiğiniz otomobil sabah tek bir tık sesiyle çalışmıyorsa sebebi çoğunlukla ani akü çökmesidir. Yanlış kablo aktarmasından kaçınmanın yollarını inceledik.
-- **TEM ve D-100 Otoyolunda Araç Arızalandığında Hayati Güvenlik Adımları** (https://gebzecekici.tr/blog/tem-ve-d100-otoyolunda-arac-arizasinda-guvenlik-adimlari.html): Yüksek hızla akan ağır vasıta ve otoyol trafiğinde emniyet şeridinde geçirilen her dakika kritiktir. TEM ve D-100’de hayat kurtaran güvenlik protokolünü derledik.
-- **Gebze Oto Çekici Fiyatları 2026: Ücretler Neye Göre Hesaplanır?** (https://gebzecekici.tr/blog/gebze-oto-cekici-fiyatlari-nasil-hesaplanir.html): Oto çekici ücretleri rastgele söylenmez; açılış mesafesi, kilometre, araç sınıfı ve ekipman ihtiyacı temel belirleyicilerdir. Sürpriz masraflardan korunmanın yollarını açıkladık.
-- **Kapalı Otoparkta veya Kilitli Şanzımanla Kalan Araç Nasıl Kurtarılır?** (https://gebzecekici.tr/blog/kapali-otoparkta-ve-kilitli-sanzimanda-arac-kurtarma.html): Alçak tavanlı site garajlarında ve AVM otoparklarında standart çekiciler içeri giremez. 1.90m alçak kabinli çekici ve doli aparatıyla hasarsız tahliye sürecini anlattık.
-- **Elektrikli Araç (Togg, Tesla) Gebze Çekici ve Batarya Korumalı Taşıma** (https://gebzecekici.tr/blog/elektrikli-arac-gebze-cekici-batarya-koruma.html): Elektrikli otomobillerde batarya paketi tüm alt şasiyi kaplar. Çekme modu (Tow Mode) açılmayan veya şarjı biten EV modellerde sıfır hasarlı taşıma kurallarını özetledik.
-- **Eskihisar Feribot ve Osmangazi Köprüsü Yolunda Arıza Rehberi** (https://gebzecekici.tr/blog/eskihisar-feribot-osmangazi-koprusu-ariza-rehberi.html): Tatilde veya iş seyahatinde Eskihisar rampasında ya da Osmangazi Köprüsü yaklaşımında aracınız arızalandığında trafiği riske atmadan izlemeniz gereken 4 kritik adım.
-- **GOSB ve TOSB Fabrikalarında Kurumsal Filo Çekici ve Vardiya Rehberi** (https://gebzecekici.tr/blog/gosb-tosb-kurumsal-filo-cekici-proseduru.html): Organize sanayi bölgelerinde vardiya çıkışında veya sevkiyat sırasında arızalanan ticari araçlar, personel servisleri ve forkliftler için kurumsal kurtarma standartlarını derledik.

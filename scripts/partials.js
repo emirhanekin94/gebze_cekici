@@ -134,9 +134,10 @@ function head({ title, description, canonical, ogImage, heroPreload, schemas = [
   <meta name="twitter:image" content="${esc(imgUrl)}">${preloadLinks}
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" media="print" onload="this.media='all'">
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap"></noscript>
-  <link rel="stylesheet" href="/css/style.css?v=15">${gtmHeadBlock}
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=optional">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=optional" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=optional"></noscript>
+  <link rel="stylesheet" href="/css/style.css?v=16">${gtmHeadBlock}
   <script>window.__SITE_ADS__=${adsConfig};</script>
 ${schemaBlocks}
 </head>
@@ -168,8 +169,8 @@ function headerNav(activeKey, regionCtx = null) {
 
   return `<header class="site-header">
   <div class="header-inner">
-    <a href="/" class="brand-link" aria-label="${esc(navTitle)} — Ana Sayfa">
-      <img src="/images/logo.svg" alt="${esc(BUSINESS.name)} Amblem" width="38" height="38" class="brand-mark">
+    <a href="/" class="brand-link">
+      <img src="/images/logo.svg" alt="" width="38" height="38" class="brand-mark" aria-hidden="true">
       <div class="logo-text">
         <span class="logo-title">${esc(navTitle)}</span>
         <span class="logo-sub">${esc(navSub)}</span>
@@ -543,7 +544,7 @@ function stickyActions(regionName = 'Gebze') {
   <a href="tel:${BUSINESS.phoneTel}" class="sticky-btn sticky-btn-call" aria-label="Hemen Ara ${BUSINESS.phoneDisplay}">
     ${ICONS.phone} <span>HEMEN ARA</span>
   </a>
-  <a href="${waUrl(regionName)}" class="sticky-btn sticky-btn-wp btn-send-location" data-region="${esc(regionName)}" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Konum Gönder">
+  <a href="${waUrl(regionName)}" class="sticky-btn sticky-btn-wp btn-send-location" data-region="${esc(regionName)}" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Konum At">
     ${ICONS.whatsapp} <span>KONUM AT</span>
   </a>
 </div>`;
