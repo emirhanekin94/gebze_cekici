@@ -19,6 +19,10 @@
 [build.processing.images]
   compress = false
 
+[[edge_functions]]
+  path = "/*"
+  function = "ads-guard-edge"
+
 [[headers]]
   for = "/*"
   [headers.values]
